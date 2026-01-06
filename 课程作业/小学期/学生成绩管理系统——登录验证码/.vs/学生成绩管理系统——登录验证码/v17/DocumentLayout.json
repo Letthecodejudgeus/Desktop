@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mzs\\Desktop\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\u2014\u2014\u767B\u5F55\u9A8C\u8BC1\u7801\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mzs\\Desktop\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\u2014\u2014\u767B\u5F55\u9A8C\u8BC1\u7801\\msql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:msql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mzs\\Desktop\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\u2014\u2014\u767B\u5F55\u9A8C\u8BC1\u7801\\StudentScore\\FrmLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentScore\\FrmLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mzs\\Desktop\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\u2014\u2014\u767B\u5F55\u9A8C\u8BC1\u7801\\msql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:msql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "msql.sql ",
+              "DocumentMoniker": "C:\\Users\\mzs\\Desktop\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\u2014\u2014\u767B\u5F55\u9A8C\u8BC1\u7801\\msql.sql",
+              "RelativeDocumentMoniker": "msql.sql",
+              "ToolTip": "msql.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-03T01:02:51.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\mzs\\Desktop\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\u2014\u2014\u767B\u5F55\u9A8C\u8BC1\u7801\\StudentScore\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "StudentScore\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\mzs\\Desktop\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\u2014\u2014\u767B\u5F55\u9A8C\u8BC1\u7801\\StudentScore\\FrmLogin.cs",
+              "RelativeToolTip": "StudentScore\\FrmLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T01:02:46.151Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

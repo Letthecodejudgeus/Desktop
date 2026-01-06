@@ -1,0 +1,67 @@
+|accelerator
+zeroflag <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+q[0] <= register_v:inst.data_out[0]
+q[1] <= register_v:inst.data_out[1]
+q[2] <= register_v:inst.data_out[2]
+q[3] <= register_v:inst.data_out[3]
+q[4] <= register_v:inst.data_out[4]
+q[5] <= register_v:inst.data_out[5]
+q[6] <= register_v:inst.data_out[6]
+q[7] <= register_v:inst.data_out[7]
+clk => register_v:inst.clk
+zero => register_v:inst.clr
+latch => register_v:inst.latch
+d[0] => register_v:inst.data_in[0]
+d[1] => register_v:inst.data_in[1]
+d[2] => register_v:inst.data_in[2]
+d[3] => register_v:inst.data_in[3]
+d[4] => register_v:inst.data_in[4]
+d[5] => register_v:inst.data_in[5]
+d[6] => register_v:inst.data_in[6]
+d[7] => register_v:inst.data_in[7]
+nagativeflag <= register_v:inst.data_out[7]
+
+
+|accelerator|register_v:inst
+clk => data_out[0]~reg0.CLK
+clk => data_out[1]~reg0.CLK
+clk => data_out[2]~reg0.CLK
+clk => data_out[3]~reg0.CLK
+clk => data_out[4]~reg0.CLK
+clk => data_out[5]~reg0.CLK
+clk => data_out[6]~reg0.CLK
+clk => data_out[7]~reg0.CLK
+clr => data_out[0]~reg0.ACLR
+clr => data_out[1]~reg0.ACLR
+clr => data_out[2]~reg0.ACLR
+clr => data_out[3]~reg0.ACLR
+clr => data_out[4]~reg0.ACLR
+clr => data_out[5]~reg0.ACLR
+clr => data_out[6]~reg0.ACLR
+clr => data_out[7]~reg0.ACLR
+data_in[0] => data_out[0]~reg0.DATAIN
+data_in[1] => data_out[1]~reg0.DATAIN
+data_in[2] => data_out[2]~reg0.DATAIN
+data_in[3] => data_out[3]~reg0.DATAIN
+data_in[4] => data_out[4]~reg0.DATAIN
+data_in[5] => data_out[5]~reg0.DATAIN
+data_in[6] => data_out[6]~reg0.DATAIN
+data_in[7] => data_out[7]~reg0.DATAIN
+data_out[0] <= data_out[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+data_out[1] <= data_out[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+data_out[2] <= data_out[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+data_out[3] <= data_out[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+data_out[4] <= data_out[4]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+data_out[5] <= data_out[5]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+data_out[6] <= data_out[6]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+data_out[7] <= data_out[7]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+latch => data_out[0]~reg0.ENA
+latch => data_out[7]~reg0.ENA
+latch => data_out[6]~reg0.ENA
+latch => data_out[5]~reg0.ENA
+latch => data_out[4]~reg0.ENA
+latch => data_out[3]~reg0.ENA
+latch => data_out[2]~reg0.ENA
+latch => data_out[1]~reg0.ENA
+
+

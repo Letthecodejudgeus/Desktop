@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\projects\\SuperMarket111\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|e:\\projects\\supermarket111\\supermarket111\\public.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\public.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\public.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\public.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|e:\\projects\\supermarket111\\supermarket111\\upublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\upublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|e:\\projects\\supermarket111\\supermarket111\\upublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\upublic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\billing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\goods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\goods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\goods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\goods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_MZS_DOCUMENTS_WHITEBOOKSHOPDB.MDF/True/SqlTable/dbo.TTb1.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\splash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\splash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|E:\\projects\\SuperMarket111\\supermarket111\\adminlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE518604-C271-407C-9693-90888D8D3A23}|SuperMarket111\\SuperMarket111.csproj|solutionrelative:supermarket111\\adminlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_MZS_DOCUMENTS_WHITEBOOKSHOPDB.MDF/True/SqlTable/dbo.BillTb1.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "public.cs",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\public.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\public.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\public.cs*",
+              "RelativeToolTip": "SuperMarket111\\public.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T08:27:57.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Program.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Program.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Program.cs",
+              "RelativeToolTip": "SuperMarket111\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAABAwBIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T06:38:16.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Billing.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Billing.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Billing.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Billing.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "SuperMarket111\\Billing.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T08:23:48.882Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashBoard.cs",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\DashBoard.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\DashBoard.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\DashBoard.cs",
+              "RelativeToolTip": "SuperMarket111\\DashBoard.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAIA3wCEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T05:33:04.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Billing.cs",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Billing.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Billing.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Billing.cs",
+              "RelativeToolTip": "SuperMarket111\\Billing.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAhwLkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T00:13:57.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Upublic.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Upublic.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Upublic.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Upublic.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "SuperMarket111\\Upublic.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T01:08:33.977Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Upublic.cs",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Upublic.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Upublic.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Upublic.cs",
+              "RelativeToolTip": "SuperMarket111\\Upublic.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAIA1wBkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T01:10:49.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Goods.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Goods.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Goods.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Goods.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "SuperMarket111\\Goods.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T12:24:37.583Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "public.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\public.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\public.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\public.cs [\u8BBE\u8BA1]*",
+              "RelativeToolTip": "SuperMarket111\\public.cs [\u8BBE\u8BA1]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T08:25:45.773Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Goods.cs",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Goods.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Goods.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Goods.cs",
+              "RelativeToolTip": "SuperMarket111\\Goods.cs",
+              "ViewState": "AgIAANoAAAAAAAAAAAAhwOUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T05:27:59.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashBoard.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\DashBoard.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\DashBoard.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\DashBoard.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "SuperMarket111\\DashBoard.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T00:13:15.747Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Users.cs",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Users.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Users.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Users.cs",
+              "RelativeToolTip": "SuperMarket111\\Users.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAawL8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T06:46:38.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Login.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Login.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Login.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "SuperMarket111\\Login.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T12:08:01.056Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "dbo.TTb1 [\u6570\u636E]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_MZS_DOCUMENTS_WHITEBOOKSHOPDB.MDF/True/SqlTable/dbo.TTb1.sql",
+              "ToolTip": "dbo.TTb1 [\u6570\u636E]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-05T00:15:28.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Users.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Users.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Users.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Users.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "SuperMarket111\\Users.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T08:28:08.065Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Splash.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Splash.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Splash.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Splash.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "SuperMarket111\\Splash.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T11:57:17.486Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Login.cs",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\Login.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\Login.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\Login.cs",
+              "RelativeToolTip": "SuperMarket111\\Login.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAQwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T07:05:12.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminLogin.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\projects\\SuperMarket111\\SuperMarket111\\AdminLogin.cs",
+              "RelativeDocumentMoniker": "SuperMarket111\\AdminLogin.cs",
+              "ToolTip": "E:\\projects\\SuperMarket111\\SuperMarket111\\AdminLogin.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "SuperMarket111\\AdminLogin.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T07:41:07.444Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "dbo.BillTb1.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_MZS_DOCUMENTS_WHITEBOOKSHOPDB.MDF/True/SqlTable/dbo.BillTb1.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_MZS_DOCUMENTS_WHITEBOOKSHOPDB.MDF/True/SqlTable/dbo.BillTb1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-04T05:45:29.09Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+|numberunit
+carryout <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+carryin => inst1.IN0
+carryin => inst10.IN0
+carryin => inst2.IN0
+n => inst1.IN1
+n => inst.IN0
+n => inst7.IN0
+latch => inst8.IN0
+latch => inst3.IN1
+clr => inst9.ACLR
+clk => inst9.CLK
+enable => inst11.OE
+
+

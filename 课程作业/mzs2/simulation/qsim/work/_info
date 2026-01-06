@@ -1,0 +1,73 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/mzs2/simulation/qsim
+vaccelerator
+Z1 !s110 1761881495
+!i10b 1
+!s100 _cc[3fj61HE1:[6lVbm232
+IHeDgXRXR<B<RK`8[73^i^2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1761881495
+Z4 8accelerator.vo
+Z5 Faccelerator.vo
+L0 31
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1761881495.000000
+Z8 !s107 accelerator.vo|
+Z9 !s90 -work|work|accelerator.vo|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+vaccelerator_vlg_vec_tst
+R1
+!i10b 1
+!s100 I_;lQ8<B9Bjc4=Q7K0lb^1
+I0h[clam0JBHKC6X]nA`aQ2
+R2
+R0
+w1761881494
+8Waveform.vwf.vt
+FWaveform.vwf.vt
+L0 29
+R6
+r1
+!s85 0
+31
+R7
+!s107 Waveform.vwf.vt|
+!s90 -work|work|Waveform.vwf.vt|
+!i113 1
+R10
+R11
+vhard_block
+R1
+!i10b 1
+!s100 a^<N25:`e:GY[g2geW4O:3
+IGOGl;LGD<F^Y0hQ_kV8R21
+R2
+R0
+R3
+R4
+R5
+L0 679
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+R11

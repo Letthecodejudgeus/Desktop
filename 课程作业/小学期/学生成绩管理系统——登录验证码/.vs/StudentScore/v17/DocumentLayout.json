@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nepu\\Desktop\\2024\u9762\u5411\u5BF9\u8C61\u8BFE\u7A0B\u8BBE\u8BA1\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\uFF08\u65B0\u7248\uFF09\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20E385C9-8820-4445-A3B5-16D93FFC9490}|StudentScore\\StudentScore.csproj|C:\\Users\\nepu\\Desktop\\2024\u9762\u5411\u5BF9\u8C61\u8BFE\u7A0B\u8BBE\u8BA1\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\uFF08\u65B0\u7248\uFF09\\studentscore\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20E385C9-8820-4445-A3B5-16D93FFC9490}|StudentScore\\StudentScore.csproj|solutionrelative:studentscore\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20E385C9-8820-4445-A3B5-16D93FFC9490}|StudentScore\\StudentScore.csproj|c:\\users\\nepu\\desktop\\2024\u9762\u5411\u5BF9\u8C61\u8BFE\u7A0B\u8BBE\u8BA1\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\uFF08\u65B0\u7248\uFF09\\studentscore\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20E385C9-8820-4445-A3B5-16D93FFC9490}|StudentScore\\StudentScore.csproj|solutionrelative:studentscore\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20E385C9-8820-4445-A3B5-16D93FFC9490}|StudentScore\\StudentScore.csproj|C:\\Users\\nepu\\Desktop\\2024\u9762\u5411\u5BF9\u8C61\u8BFE\u7A0B\u8BBE\u8BA1\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\uFF08\u65B0\u7248\uFF09\\studentscore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20E385C9-8820-4445-A3B5-16D93FFC9490}|StudentScore\\StudentScore.csproj|solutionrelative:studentscore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\nepu\\Desktop\\2024\u9762\u5411\u5BF9\u8C61\u8BFE\u7A0B\u8BBE\u8BA1\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\uFF08\u65B0\u7248\uFF09\\StudentScore\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "StudentScore\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\nepu\\Desktop\\2024\u9762\u5411\u5BF9\u8C61\u8BFE\u7A0B\u8BBE\u8BA1\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\uFF08\u65B0\u7248\uFF09\\StudentScore\\FrmLogin.cs",
+              "RelativeToolTip": "StudentScore\\FrmLogin.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAIwEAAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-25T08:51:54.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nepu\\Desktop\\2024\u9762\u5411\u5BF9\u8C61\u8BFE\u7A0B\u8BBE\u8BA1\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\uFF08\u65B0\u7248\uFF09\\StudentScore\\Program.cs",
+              "RelativeDocumentMoniker": "StudentScore\\Program.cs",
+              "ToolTip": "C:\\Users\\nepu\\Desktop\\2024\u9762\u5411\u5BF9\u8C61\u8BFE\u7A0B\u8BBE\u8BA1\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\uFF08\u65B0\u7248\uFF09\\StudentScore\\Program.cs",
+              "RelativeToolTip": "StudentScore\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADwvwcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-25T08:51:54.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmLogin.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\nepu\\Desktop\\2024\u9762\u5411\u5BF9\u8C61\u8BFE\u7A0B\u8BBE\u8BA1\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\uFF08\u65B0\u7248\uFF09\\StudentScore\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "StudentScore\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\nepu\\Desktop\\2024\u9762\u5411\u5BF9\u8C61\u8BFE\u7A0B\u8BBE\u8BA1\\\u5B66\u751F\u6210\u7EE9\u7BA1\u7406\u7CFB\u7EDF\uFF08\u65B0\u7248\uFF09\\StudentScore\\FrmLogin.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "StudentScore\\FrmLogin.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-25T08:51:54.605Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+C:\Users\nepu\source\repos\StudentScore\StudentScore\bin\Debug\StudentScore.exe.config
+C:\Users\nepu\source\repos\StudentScore\StudentScore\bin\Debug\StudentScore.exe
+C:\Users\nepu\source\repos\StudentScore\StudentScore\bin\Debug\StudentScore.pdb
+C:\Users\nepu\source\repos\StudentScore\StudentScore\obj\Debug\StudentScore.csproj.AssemblyReference.cache
+C:\Users\nepu\source\repos\StudentScore\StudentScore\obj\Debug\StudentScore.Form1.resources
+C:\Users\nepu\source\repos\StudentScore\StudentScore\obj\Debug\StudentScore.Properties.Resources.resources
+C:\Users\nepu\source\repos\StudentScore\StudentScore\obj\Debug\StudentScore.csproj.GenerateResource.cache
+C:\Users\nepu\source\repos\StudentScore\StudentScore\obj\Debug\StudentScore.csproj.CoreCompileInputs.cache
+C:\Users\nepu\source\repos\StudentScore\StudentScore\obj\Debug\StudentScore.exe
+C:\Users\nepu\source\repos\StudentScore\StudentScore\obj\Debug\StudentScore.pdb
+C:\Users\nepu\source\repos\StudentScore\StudentScore\obj\Debug\StudentScore.FrmLogin.resources
+E:\08 面向对象程序设计课程文档\2024面向对象程序设计\学生成绩管理系统（新版）\StudentScore\bin\Debug\StudentScore.exe.config
+E:\08 面向对象程序设计课程文档\2024面向对象程序设计\学生成绩管理系统（新版）\StudentScore\bin\Debug\StudentScore.exe
+E:\08 面向对象程序设计课程文档\2024面向对象程序设计\学生成绩管理系统（新版）\StudentScore\bin\Debug\StudentScore.pdb
+E:\08 面向对象程序设计课程文档\2024面向对象程序设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.csproj.AssemblyReference.cache
+E:\08 面向对象程序设计课程文档\2024面向对象程序设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.Form1.resources
+E:\08 面向对象程序设计课程文档\2024面向对象程序设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.FrmLogin.resources
+E:\08 面向对象程序设计课程文档\2024面向对象程序设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.Properties.Resources.resources
+E:\08 面向对象程序设计课程文档\2024面向对象程序设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.csproj.GenerateResource.cache
+E:\08 面向对象程序设计课程文档\2024面向对象程序设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.csproj.CoreCompileInputs.cache
+E:\08 面向对象程序设计课程文档\2024面向对象程序设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.exe
+E:\08 面向对象程序设计课程文档\2024面向对象程序设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.pdb
+C:\Users\nepu\Desktop\2024面向对象课程设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.csproj.AssemblyReference.cache
+C:\Users\nepu\Desktop\2024面向对象课程设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.FrmLogin.resources
+C:\Users\nepu\Desktop\2024面向对象课程设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.Properties.Resources.resources
+C:\Users\nepu\Desktop\2024面向对象课程设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.csproj.GenerateResource.cache
+C:\Users\nepu\Desktop\2024面向对象课程设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.csproj.CoreCompileInputs.cache
+C:\Users\nepu\Desktop\2024面向对象课程设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.exe
+C:\Users\nepu\Desktop\2024面向对象课程设计\学生成绩管理系统（新版）\StudentScore\obj\Debug\StudentScore.pdb
+C:\Users\nepu\Desktop\2024面向对象课程设计\学生成绩管理系统（新版）\StudentScore\bin\Debug\StudentScore.exe.config
+C:\Users\nepu\Desktop\2024面向对象课程设计\学生成绩管理系统（新版）\StudentScore\bin\Debug\StudentScore.exe
+C:\Users\nepu\Desktop\2024面向对象课程设计\学生成绩管理系统（新版）\StudentScore\bin\Debug\StudentScore.pdb
+D:\OOP2024\2024面向对象课程设计\每日一块开发糖\开发糖3——验证码\学生成绩管理系统——登录验证码\StudentScore\bin\Debug\StudentScore.exe.config
+D:\OOP2024\2024面向对象课程设计\每日一块开发糖\开发糖3——验证码\学生成绩管理系统——登录验证码\StudentScore\obj\Debug\StudentScore.exe
+D:\OOP2024\2024面向对象课程设计\每日一块开发糖\开发糖3——验证码\学生成绩管理系统——登录验证码\StudentScore\obj\Debug\StudentScore.pdb
+D:\OOP2024\2024面向对象课程设计\每日一块开发糖\开发糖3——验证码\学生成绩管理系统——登录验证码\StudentScore\bin\Debug\StudentScore.exe
+D:\OOP2024\2024面向对象课程设计\每日一块开发糖\开发糖3——验证码\学生成绩管理系统——登录验证码\StudentScore\bin\Debug\StudentScore.pdb
+D:\OOP2024\2024面向对象课程设计\每日一块开发糖\开发糖3——验证码\学生成绩管理系统——登录验证码\StudentScore\obj\Debug\StudentScore.FrmLogin.resources
+D:\OOP2024\2024面向对象课程设计\每日一块开发糖\开发糖3——验证码\学生成绩管理系统——登录验证码\StudentScore\obj\Debug\StudentScore.Properties.Resources.resources
+D:\OOP2024\2024面向对象课程设计\每日一块开发糖\开发糖3——验证码\学生成绩管理系统——登录验证码\StudentScore\obj\Debug\StudentScore.csproj.GenerateResource.Cache
+D:\OOP2024\2024面向对象课程设计\每日一块开发糖\开发糖3——验证码\学生成绩管理系统——登录验证码\StudentScore\obj\Debug\StudentScore.csprojResolveAssemblyReference.cache

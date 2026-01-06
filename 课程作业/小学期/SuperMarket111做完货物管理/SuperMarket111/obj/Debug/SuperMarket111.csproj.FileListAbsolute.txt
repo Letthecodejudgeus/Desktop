@@ -1,0 +1,14 @@
+E:\projects\SuperMarket111\SuperMarket111\bin\Debug\SuperMarket111.exe.config
+E:\projects\SuperMarket111\SuperMarket111\bin\Debug\SuperMarket111.exe
+E:\projects\SuperMarket111\SuperMarket111\bin\Debug\SuperMarket111.pdb
+E:\projects\SuperMarket111\SuperMarket111\obj\Debug\SuperMarket111.csproj.AssemblyReference.cache
+E:\projects\SuperMarket111\SuperMarket111\obj\Debug\SuperMarket111.DashBoard.resources
+E:\projects\SuperMarket111\SuperMarket111\obj\Debug\SuperMarket111.Goods.resources
+E:\projects\SuperMarket111\SuperMarket111\obj\Debug\SuperMarket111.Login.resources
+E:\projects\SuperMarket111\SuperMarket111\obj\Debug\SuperMarket111.Splash.resources
+E:\projects\SuperMarket111\SuperMarket111\obj\Debug\SuperMarket111.Properties.Resources.resources
+E:\projects\SuperMarket111\SuperMarket111\obj\Debug\SuperMarket111.Users.resources
+E:\projects\SuperMarket111\SuperMarket111\obj\Debug\SuperMarket111.csproj.GenerateResource.cache
+E:\projects\SuperMarket111\SuperMarket111\obj\Debug\SuperMarket111.csproj.CoreCompileInputs.cache
+E:\projects\SuperMarket111\SuperMarket111\obj\Debug\SuperMarket111.exe
+E:\projects\SuperMarket111\SuperMarket111\obj\Debug\SuperMarket111.pdb
